@@ -1,0 +1,13 @@
+🤖 NOME DO BOT: ConsultaOAB_vh_bot
+🔗 LINK: t.me/ConsultaOAB_vh_bot
+
+🔑 TOKEN: 7813790292:AAHlQ-Yf9xcNhbt6nGSg9wtz2b_9Vz_ICbM
+🆔 SEU ID: 7852499146
+
+✅ FUNÇÕES:
+- Consulta detalhada OAB oficial
+- Bloqueio de acesso (só você usa)
+- Dados: Nome, Situação, Ano, Cidade, Especialidades, Ocorrências, CAA
+
+🌐 HOSPEDAGEM: Render.com (plano gratuito)
+📂 REPOSITÓRIO: GitHub → bot-oab-exclusivo
